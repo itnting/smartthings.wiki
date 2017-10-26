@@ -1,0 +1,1 @@
+This is edited code from meavydev's code to also allow my mode monitor to work. I edited a whole bunch of other stuff as well but the device specific stuff is all the same.
