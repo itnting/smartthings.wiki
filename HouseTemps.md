@@ -1,0 +1,1 @@
+This device handler is just an edited version of a thermostat so I could test location mode monitor. The addition is the code to change the setpoint based on the current modes.
