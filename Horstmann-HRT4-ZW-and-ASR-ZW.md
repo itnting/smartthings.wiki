@@ -1,0 +1,5 @@
+I purchased a couple of these as a kit since they were cheaper than the Secure SSR303 & SRT321 device, in fact I managed to get the two devices as a kit for same price as HRT4-ZW on its own which was weird.
+
+I have used code from various sources online none is my own work fully. I have made the most changes to the SRT321 code. I use these devices currently without associating the ASR-ZW to the HRT4-ZW. I have written several apps which control the checks on if devices need to be switched on off as well as monitoring temperature changes to log save points for location modes.
+
+The idea of the location mode monitor is to have the ability to alter the heatSetpoint when the location mode changes. Unfortunately because the device handler can not be dynamic it has made it a bit tricky to store the set Points there. So as long as you have the same modes the code will not need changing.
